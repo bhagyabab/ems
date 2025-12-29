@@ -1,0 +1,42 @@
+.delete-employee-page {
+  min-height: 80vh;
+  background: #e8f4f8;
+  padding-bottom: 50px;
+}
+
+.page-header .page-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #2c5364;
+}
+
+.page-header .page-subtitle {
+  color: #4a7c89;
+  font-size: 1rem;
+}
+
+.form-card {
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  background: #fff;
+}
+
+.form-card .form-control {
+  border-radius: 12px;
+  padding: 12px 15px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+}
+
+.form-card .btn {
+  padding: 12px;
+  font-size: 1rem;
+  border-radius: 12px;
+  background: #2c5364;
+  color: #fff;
+  border: none;
+}
+
+.form-card .btn:hover {
+  background: #1b3a47;
+}
